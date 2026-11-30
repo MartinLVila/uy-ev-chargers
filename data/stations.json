@@ -40,8 +40,8 @@
     "latitude": -34.837595,
     "longitude": -56.015783,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -56,8 +56,8 @@
     "latitude": -34.88055,
     "longitude": -56.0673406,
     "presence": "listed",
-    "connectors": 5,
-    "operational": 5,
+    "connectors": 6,
+    "operational": 6,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1465,11 +1465,11 @@
     "longitude": -55.7644038,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 1,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "centro-de-eventos-latu",
@@ -1575,13 +1575,13 @@
     "department": "Colonia",
     "latitude": -34.3371311,
     "longitude": -57.2530074,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "disco-8-de-octubre-y-garibaldi",
@@ -1705,11 +1705,11 @@
     "longitude": -58.24494,
     "presence": "listed",
     "connectors": 4,
-    "operational": 2,
-    "faulted": 2,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "ecilda-paullier",
@@ -1785,11 +1785,11 @@
     "longitude": -56.104194,
     "presence": "listed",
     "connectors": 8,
-    "operational": 8,
-    "faulted": 0,
+    "operational": 6,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "estacion-atlantida",
@@ -2521,11 +2521,11 @@
     "longitude": -54.940704,
     "presence": "listed",
     "connectors": 8,
-    "operational": 8,
-    "faulted": 0,
+    "operational": 7,
+    "faulted": 1,
     "unknown": 0,
     "absent": 2,
-    "outOfService": 2
+    "outOfService": 3
   },
   {
     "slug": "liv-district-carrasco-1",
@@ -2649,11 +2649,11 @@
     "longitude": -56.136669,
     "presence": "listed",
     "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "moreira-automoviles-atlantida",
@@ -2777,11 +2777,11 @@
     "longitude": -56.195179,
     "presence": "listed",
     "connectors": 8,
-    "operational": 6,
-    "faulted": 2,
+    "operational": 8,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "palacio-de-la-luz-dc-mendoza",
@@ -3047,13 +3047,13 @@
     "department": "Colonia",
     "latitude": -33.8758797,
     "longitude": -57.3708861,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "plaza-artigas-la-floresta",
@@ -3705,11 +3705,11 @@
     "longitude": -54.9162997,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "san-ramon",
@@ -4105,11 +4105,11 @@
     "longitude": -55.274783,
     "presence": "listed",
     "connectors": 8,
-    "operational": 8,
-    "faulted": 0,
+    "operational": 6,
+    "faulted": 2,
     "unknown": 0,
     "absent": 3,
-    "outOfService": 3
+    "outOfService": 5
   },
   {
     "slug": "terminal-punta-del-diablo",
@@ -4231,13 +4231,13 @@
     "department": "San José",
     "latitude": -34.632346,
     "longitude": -56.615782,
-    "presence": "listed",
-    "connectors": 3,
-    "operational": 2,
-    "faulted": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
+    "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 1
+    "absent": 3,
+    "outOfService": 3
   },
   {
     "slug": "utec-durazno",
