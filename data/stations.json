@@ -25,11 +25,11 @@
     "longitude": -56.15184,
     "presence": "listed",
     "connectors": 8,
-    "operational": 6,
-    "faulted": 2,
+    "operational": 8,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "aeropuerto-de-carrasco",
@@ -281,11 +281,11 @@
     "longitude": -53.455267,
     "presence": "listed",
     "connectors": 1,
-    "operational": 1,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "ancap-ciudad-del-plata",
@@ -537,11 +537,11 @@
     "longitude": -56.744655,
     "presence": "listed",
     "connectors": 3,
-    "operational": 3,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "ancap-los-cerrillos",
@@ -841,11 +841,11 @@
     "longitude": -56.726218,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 4,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 4
   },
   {
     "slug": "ancap-san-luis",
@@ -985,11 +985,11 @@
     "longitude": -54.39778,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "ancap-trinidad",
@@ -1129,7 +1129,23 @@
     "longitude": -56.153853,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
+    "operational": 2,
+    "faulted": 2,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 2
+  },
+  {
+    "slug": "aventura-shopping",
+    "name": "Aventura Shopping",
+    "address": "Garzón esquina María Orticochea",
+    "city": "Montevideo",
+    "department": "Montevideo",
+    "latitude": -34.840565,
+    "longitude": -56.218687,
+    "presence": "listed",
+    "connectors": 10,
+    "operational": 10,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1575,13 +1591,13 @@
     "department": "Colonia",
     "latitude": -34.3371311,
     "longitude": -57.2530074,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "disco-8-de-octubre-y-garibaldi",
@@ -1705,11 +1721,11 @@
     "longitude": -58.24494,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "ecilda-paullier",
@@ -1769,11 +1785,11 @@
     "longitude": -56.140618,
     "presence": "listed",
     "connectors": 22,
-    "operational": 21,
-    "faulted": 1,
+    "operational": 22,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "electrolinera-malvin",
@@ -1800,8 +1816,8 @@
     "latitude": -34.737227,
     "longitude": -55.767286,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1991,13 +2007,13 @@
     "department": "Maldonado",
     "latitude": -34.967524,
     "longitude": -54.951832,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "estacion-punta-del-este-club-ituzaingo",
@@ -2313,11 +2329,11 @@
     "longitude": -56.185525,
     "presence": "listed",
     "connectors": 5,
-    "operational": 5,
-    "faulted": 0,
+    "operational": 4,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "jardines-de-la-sierra",
@@ -2569,11 +2585,11 @@
     "longitude": -56.248159,
     "presence": "listed",
     "connectors": 1,
-    "operational": 1,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "macromercado-maldonado",
@@ -2585,11 +2601,11 @@
     "longitude": -54.944933,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "macromercado-rivera",
@@ -2807,13 +2823,13 @@
     "department": "Montevideo",
     "latitude": -34.8853358,
     "longitude": -56.1955046,
-    "presence": "listed",
-    "connectors": 4,
-    "operational": 4,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 4,
+    "outOfService": 4
   },
   {
     "slug": "palacio-de-la-luz-paraguay",
@@ -2969,11 +2985,11 @@
     "longitude": -57.632967,
     "presence": "listed",
     "connectors": 3,
-    "operational": 2,
-    "faulted": 1,
+    "operational": 3,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "parque-santa-teresa",
@@ -3033,11 +3049,11 @@
     "longitude": -57.970822,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "plaza-artigas",
@@ -3609,11 +3625,11 @@
     "longitude": -54.385449,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "punta-del-este-parada-3",
@@ -3785,11 +3801,11 @@
     "longitude": -56.169246,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 1,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "shopping-sineriz",
@@ -3817,11 +3833,11 @@
     "longitude": -56.0580876,
     "presence": "listed",
     "connectors": 12,
-    "operational": 10,
-    "faulted": 2,
+    "operational": 12,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "talice",
@@ -4008,8 +4024,8 @@
     "latitude": -34.861207,
     "longitude": -56.0733388,
     "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -4072,12 +4088,12 @@
     "latitude": -34.873082,
     "longitude": -56.248884,
     "presence": "listed",
-    "connectors": 3,
+    "connectors": 2,
     "operational": 2,
-    "faulted": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "terminal-del-cerro-2",
@@ -4106,6 +4122,22 @@
     "presence": "listed",
     "connectors": 1,
     "operational": 1,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
+    "slug": "terminal-omnibus-jose-battle-y-ordonez",
+    "name": "Terminal Omnibus José Battle y Ordoñez",
+    "address": "Gral José Artigas y Ruta 7",
+    "city": "José Batlle y Ordoñez",
+    "department": "Lavalleja",
+    "latitude": -33.4683566,
+    "longitude": -55.1493042,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -4231,13 +4263,13 @@
     "department": "Artigas",
     "latitude": -30.259375,
     "longitude": -57.599202,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "ute-libertad",
@@ -4313,11 +4345,11 @@
     "longitude": -54.3985881,
     "presence": "listed",
     "connectors": 8,
-    "operational": 8,
-    "faulted": 0,
+    "operational": 7,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "voltt-test",
