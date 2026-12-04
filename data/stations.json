@@ -56,8 +56,8 @@
     "latitude": -34.88055,
     "longitude": -56.0673406,
     "presence": "listed",
-    "connectors": 6,
-    "operational": 6,
+    "connectors": 5,
+    "operational": 5,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -537,11 +537,11 @@
     "longitude": -56.744655,
     "presence": "listed",
     "connectors": 3,
-    "operational": 2,
-    "faulted": 1,
+    "operational": 3,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "ancap-los-cerrillos",
@@ -681,11 +681,11 @@
     "longitude": -55.856194,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "ancap-rio-branco",
@@ -729,11 +729,11 @@
     "longitude": -54.327217,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 2,
-    "outOfService": 2
+    "outOfService": 4
   },
   {
     "slug": "ancap-roosevelt-punta-del-este",
@@ -1129,11 +1129,11 @@
     "longitude": -56.153853,
     "presence": "listed",
     "connectors": 4,
-    "operational": 2,
-    "faulted": 2,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "aventura-shopping",
@@ -1417,11 +1417,11 @@
     "longitude": -56.391217,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "carlos-reyles",
@@ -1465,11 +1465,11 @@
     "longitude": -54.154971,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "centro-de-atencion-turistica-atlantida",
@@ -1481,11 +1481,11 @@
     "longitude": -55.7644038,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 1,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "centro-de-eventos-latu",
@@ -1529,11 +1529,11 @@
     "longitude": -53.448956,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 1,
-    "outOfService": 1
+    "outOfService": 3
   },
   {
     "slug": "ciudad-rodriguez",
@@ -1721,11 +1721,11 @@
     "longitude": -58.24494,
     "presence": "listed",
     "connectors": 4,
-    "operational": 2,
-    "faulted": 2,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "ecilda-paullier",
@@ -2007,13 +2007,13 @@
     "department": "Maldonado",
     "latitude": -34.967524,
     "longitude": -54.951832,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 2,
-    "outOfService": 2
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "estacion-punta-del-este-club-ituzaingo",
@@ -2121,11 +2121,11 @@
     "longitude": -58.0716883,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "fing-reissig",
@@ -2168,12 +2168,12 @@
     "latitude": -34.866572,
     "longitude": -56.024383,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "geant-2",
@@ -2361,11 +2361,11 @@
     "longitude": -56.148899,
     "presence": "listed",
     "connectors": 4,
-    "operational": 2,
-    "faulted": 2,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "junta-local-centenario",
@@ -2552,12 +2552,12 @@
     "latitude": -34.87371,
     "longitude": -56.03831,
     "presence": "listed",
-    "connectors": 4,
-    "operational": 4,
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "macromercado-carrasco",
@@ -2696,8 +2696,8 @@
     "latitude": -34.766436,
     "longitude": -55.7608969,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -2728,12 +2728,12 @@
     "latitude": -34.9595654,
     "longitude": -54.9400916,
     "presence": "listed",
-    "connectors": 3,
+    "connectors": 2,
     "operational": 2,
-    "faulted": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "municipio-vergara",
@@ -2823,13 +2823,13 @@
     "department": "Montevideo",
     "latitude": -34.8853358,
     "longitude": -56.1955046,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
-    "absent": 4,
-    "outOfService": 4
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "palacio-de-la-luz-paraguay",
@@ -3001,11 +3001,11 @@
     "longitude": -53.552156,
     "presence": "listed",
     "connectors": 4,
-    "operational": 2,
-    "faulted": 2,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "paseo-del-este-1",
@@ -3049,11 +3049,11 @@
     "longitude": -57.970822,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "plaza-artigas",
@@ -3625,11 +3625,11 @@
     "longitude": -54.385449,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "punta-del-este-parada-3",
@@ -3672,8 +3672,8 @@
     "latitude": -34.939691,
     "longitude": -54.934102,
     "presence": "listed",
-    "connectors": 3,
-    "operational": 3,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -3785,11 +3785,11 @@
     "longitude": -56.2027049,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "shopping-nuevocentro",
@@ -4089,11 +4089,11 @@
     "longitude": -56.248884,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 1,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "terminal-del-cerro-2",
@@ -4208,6 +4208,22 @@
     "outOfService": 0
   },
   {
+    "slug": "test-location",
+    "name": "Test location",
+    "address": "Hospital Las Piedras, Doctor Alfonso Espi...",
+    "city": "Las Piedras Canelones Department",
+    "department": "Desconocido",
+    "latitude": -34.723929,
+    "longitude": -56.2206545,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
     "slug": "tienda-inglesa-central",
     "name": "Tienda Inglesa Central",
     "address": "Av Italia 5820, Montevideo, Uruguay",
@@ -4263,13 +4279,13 @@
     "department": "Artigas",
     "latitude": -30.259375,
     "longitude": -57.599202,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
-    "absent": 2,
-    "outOfService": 2
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "ute-libertad",
