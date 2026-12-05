@@ -56,8 +56,8 @@
     "latitude": -34.88055,
     "longitude": -56.0673406,
     "presence": "listed",
-    "connectors": 5,
-    "operational": 5,
+    "connectors": 6,
+    "operational": 6,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -377,11 +377,11 @@
     "longitude": -57.372838,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "ancap-florida",
@@ -407,13 +407,13 @@
     "department": "Paysandú",
     "latitude": -32.3183645,
     "longitude": -58.0743682,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "ancap-fray-bentos",
@@ -729,11 +729,11 @@
     "longitude": -54.327217,
     "presence": "listed",
     "connectors": 4,
-    "operational": 2,
-    "faulted": 2,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 2,
-    "outOfService": 4
+    "outOfService": 2
   },
   {
     "slug": "ancap-roosevelt-punta-del-este",
@@ -841,11 +841,11 @@
     "longitude": -56.726218,
     "presence": "listed",
     "connectors": 4,
-    "operational": 0,
-    "faulted": 4,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 4
+    "outOfService": 0
   },
   {
     "slug": "ancap-san-luis",
@@ -887,13 +887,13 @@
     "department": "Canelones",
     "latitude": -34.504957,
     "longitude": -56.047679,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
-    "absent": 4,
-    "outOfService": 4
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "ancap-sarandi-del-yi",
@@ -1079,13 +1079,13 @@
     "department": "Río Negro",
     "latitude": -32.704954,
     "longitude": -57.630866,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "atlantida-dc2",
@@ -1417,11 +1417,11 @@
     "longitude": -56.391217,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "carlos-reyles",
@@ -1465,11 +1465,11 @@
     "longitude": -54.154971,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "centro-de-atencion-turistica-atlantida",
@@ -1481,11 +1481,11 @@
     "longitude": -55.7644038,
     "presence": "listed",
     "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "centro-de-eventos-latu",
@@ -1529,11 +1529,11 @@
     "longitude": -53.448956,
     "presence": "listed",
     "connectors": 4,
-    "operational": 2,
-    "faulted": 2,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 1,
-    "outOfService": 3
+    "outOfService": 1
   },
   {
     "slug": "ciudad-rodriguez",
@@ -1577,11 +1577,11 @@
     "longitude": -57.835495,
     "presence": "listed",
     "connectors": 7,
-    "operational": 6,
-    "faulted": 1,
+    "operational": 7,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "colonia-valdense",
@@ -1594,6 +1594,22 @@
     "presence": "listed",
     "connectors": 1,
     "operational": 1,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
+    "slug": "disa-san-ramon",
+    "name": "Disa San Ramon",
+    "address": "Ruta 6 esq. Dr. M. Espinosa",
+    "city": "San Ramon",
+    "department": "Canelones",
+    "latitude": -34.2835166,
+    "longitude": -55.9570418,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1737,11 +1753,11 @@
     "longitude": -57.0574784,
     "presence": "listed",
     "connectors": 4,
-    "operational": 0,
-    "faulted": 4,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 4
+    "outOfService": 0
   },
   {
     "slug": "ecoparque-talice",
@@ -2121,11 +2137,11 @@
     "longitude": -58.0716883,
     "presence": "listed",
     "connectors": 4,
-    "operational": 2,
-    "faulted": 2,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "fing-reissig",
@@ -2168,12 +2184,12 @@
     "latitude": -34.866572,
     "longitude": -56.024383,
     "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "geant-2",
@@ -2519,9 +2535,9 @@
     "department": "San José",
     "latitude": -34.6361232,
     "longitude": -56.6227858,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
     "absent": 1,
@@ -2552,12 +2568,12 @@
     "latitude": -34.87371,
     "longitude": -56.03831,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
-    "absent": 2,
-    "outOfService": 2
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "macromercado-carrasco",
@@ -2585,11 +2601,11 @@
     "longitude": -56.248159,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "macromercado-maldonado",
@@ -2696,8 +2712,8 @@
     "latitude": -34.766436,
     "longitude": -55.7608969,
     "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -2921,11 +2937,11 @@
     "longitude": -56.146114,
     "presence": "listed",
     "connectors": 4,
-    "operational": 3,
-    "faulted": 1,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "parque-de-minas",
@@ -3049,11 +3065,11 @@
     "longitude": -57.970822,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "plaza-artigas",
@@ -3784,12 +3800,12 @@
     "latitude": -34.7257925,
     "longitude": -56.2027049,
     "presence": "listed",
-    "connectors": 2,
+    "connectors": 4,
     "operational": 2,
-    "faulted": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "shopping-nuevocentro",
@@ -4080,6 +4096,22 @@
     "outOfService": 0
   },
   {
+    "slug": "terminal-de-omnibus-ecilda-paullier",
+    "name": "Terminal de Omnibus Ecilda Paullier",
+    "address": "Ruta 11esq. Camino Real",
+    "city": "Ecilda Paullier",
+    "department": "Colonia",
+    "latitude": -34.361772,
+    "longitude": -57.0558791,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
     "slug": "terminal-del-cerro",
     "name": "Terminal del Cerro",
     "address": "Pedro Castellino y Ramón Tabárez",
@@ -4089,11 +4121,11 @@
     "longitude": -56.248884,
     "presence": "listed",
     "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "terminal-del-cerro-2",
@@ -4129,7 +4161,7 @@
   },
   {
     "slug": "terminal-omnibus-jose-battle-y-ordonez",
-    "name": "Terminal Omnibus José Battle y Ordoñez",
+    "name": "Terminal Ómnibus José Batlle y Ordoñez",
     "address": "Gral José Artigas y Ruta 7",
     "city": "José Batlle y Ordoñez",
     "department": "Lavalleja",
@@ -4232,8 +4264,8 @@
     "latitude": -34.883584,
     "longitude": -56.0816265,
     "presence": "listed",
-    "connectors": 4,
-    "operational": 4,
+    "connectors": 3,
+    "operational": 3,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -4296,8 +4328,8 @@
     "latitude": -34.632346,
     "longitude": -56.615782,
     "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
