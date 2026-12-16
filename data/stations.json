@@ -40,8 +40,8 @@
     "latitude": -34.837595,
     "longitude": -56.015783,
     "presence": "listed",
-    "connectors": 4,
-    "operational": 4,
+    "connectors": 3,
+    "operational": 3,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -56,8 +56,8 @@
     "latitude": -34.88055,
     "longitude": -56.0673406,
     "presence": "listed",
-    "connectors": 6,
-    "operational": 6,
+    "connectors": 5,
+    "operational": 5,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -279,12 +279,12 @@
     "department": "Rocha",
     "latitude": -33.694694,
     "longitude": -53.455267,
-    "presence": "listed",
-    "connectors": 1,
+    "presence": "delisted",
+    "connectors": 0,
     "operational": 0,
-    "faulted": 1,
+    "faulted": 0,
     "unknown": 0,
-    "absent": 0,
+    "absent": 1,
     "outOfService": 1
   },
   {
@@ -391,13 +391,13 @@
     "department": "Florida",
     "latitude": -34.096919,
     "longitude": -56.196372,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "ancap-francolino-paysandu",
@@ -679,12 +679,12 @@
     "department": "Canelones",
     "latitude": -34.694035,
     "longitude": -55.856194,
-    "presence": "delisted",
-    "connectors": 0,
+    "presence": "listed",
+    "connectors": 1,
     "operational": 0,
-    "faulted": 0,
+    "faulted": 1,
     "unknown": 0,
-    "absent": 1,
+    "absent": 0,
     "outOfService": 1
   },
   {
@@ -695,12 +695,12 @@
     "department": "Cerro Largo",
     "latitude": -32.598919,
     "longitude": -53.416144,
-    "presence": "listed",
-    "connectors": 1,
+    "presence": "delisted",
+    "connectors": 0,
     "operational": 0,
-    "faulted": 1,
+    "faulted": 0,
     "unknown": 0,
-    "absent": 0,
+    "absent": 1,
     "outOfService": 1
   },
   {
@@ -857,11 +857,11 @@
     "longitude": -55.576509,
     "presence": "listed",
     "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "ancap-santa-lucia",
@@ -1065,11 +1065,11 @@
     "longitude": -54.687176,
     "presence": "listed",
     "connectors": 1,
-    "operational": 1,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "ancap-young",
@@ -1192,8 +1192,8 @@
     "latitude": -34.783902,
     "longitude": -56.223558,
     "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1367,13 +1367,13 @@
     "department": "Montevideo",
     "latitude": -34.816702,
     "longitude": -55.978758,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "car-one-center-3",
@@ -1637,8 +1637,24 @@
     "address": "Av Italia y Magariños Cervantes",
     "city": "Montevideo",
     "department": "Montevideo",
-    "latitude": -34.886972,
-    "longitude": -56.14145,
+    "latitude": -34.88695,
+    "longitude": -56.1414662,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
+    "slug": "disco-fresh-market-av-italia-2",
+    "name": "Disco Fresh Market Av Italia 2",
+    "address": "Av Italia y Magariños Cervantes",
+    "city": "Montevideo",
+    "department": "Montevideo",
+    "latitude": -34.886974,
+    "longitude": -56.141452,
     "presence": "listed",
     "connectors": 2,
     "operational": 2,
@@ -1704,8 +1720,8 @@
     "latitude": -34.91543,
     "longitude": -56.156037,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1864,8 +1880,8 @@
     "latitude": -34.737227,
     "longitude": -55.767286,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -2169,11 +2185,11 @@
     "longitude": -58.0716883,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "fing-reissig",
@@ -2297,11 +2313,11 @@
     "longitude": -56.160038,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "hospital-de-ojos-saint-bois",
@@ -2377,11 +2393,11 @@
     "longitude": -56.185525,
     "presence": "listed",
     "connectors": 5,
-    "operational": 4,
-    "faulted": 1,
+    "operational": 5,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "jardines-de-la-sierra",
@@ -2473,11 +2489,11 @@
     "longitude": -56.185604,
     "presence": "listed",
     "connectors": 4,
-    "operational": 3,
-    "faulted": 1,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "la-cumparsita-dc",
@@ -2553,11 +2569,11 @@
     "longitude": -54.210895,
     "presence": "listed",
     "connectors": 1,
-    "operational": 1,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "latu",
@@ -2601,11 +2617,11 @@
     "longitude": -54.940704,
     "presence": "listed",
     "connectors": 8,
-    "operational": 6,
-    "faulted": 2,
+    "operational": 5,
+    "faulted": 3,
     "unknown": 0,
     "absent": 2,
-    "outOfService": 4
+    "outOfService": 5
   },
   {
     "slug": "liv-district-carrasco-1",
@@ -2647,13 +2663,13 @@
     "department": "Canelones",
     "latitude": -34.7319728,
     "longitude": -56.248159,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "macromercado-maldonado",
@@ -2967,13 +2983,13 @@
     "department": "Montevideo",
     "latitude": -34.908805,
     "longitude": -56.20082,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "parque-de-la-amistad",
@@ -2985,11 +3001,11 @@
     "longitude": -56.146114,
     "presence": "listed",
     "connectors": 4,
-    "operational": 3,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 2
   },
   {
     "slug": "parque-de-minas",
@@ -3080,12 +3096,12 @@
     "latitude": -34.880137,
     "longitude": -54.951178,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "paseo-del-este-2",
@@ -3113,11 +3129,11 @@
     "longitude": -57.970822,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "plaza-artigas",
@@ -3369,11 +3385,11 @@
     "longitude": -55.957135,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 1,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "plaza-de-la-familia-carmelo",
@@ -3497,11 +3513,11 @@
     "longitude": -58.134127,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "plaza-los-fundadores",
@@ -3545,11 +3561,11 @@
     "longitude": -56.0377477,
     "presence": "listed",
     "connectors": 18,
-    "operational": 15,
-    "faulted": 3,
+    "operational": 16,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 3
+    "outOfService": 2
   },
   {
     "slug": "plaza-rivera-fray-bentos",
@@ -3609,11 +3625,11 @@
     "longitude": -56.2367881,
     "presence": "listed",
     "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "plaza-san-jacinto",
@@ -3736,8 +3752,8 @@
     "latitude": -34.939691,
     "longitude": -54.934102,
     "presence": "listed",
-    "connectors": 4,
-    "operational": 4,
+    "connectors": 3,
+    "operational": 3,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -3801,11 +3817,11 @@
     "longitude": -54.9162997,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "san-ramon",
@@ -3832,8 +3848,8 @@
     "latitude": -34.794604,
     "longitude": -55.9982013,
     "presence": "listed",
-    "connectors": 5,
-    "operational": 5,
+    "connectors": 3,
+    "operational": 3,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -3849,11 +3865,11 @@
     "longitude": -56.2027049,
     "presence": "listed",
     "connectors": 4,
-    "operational": 3,
-    "faulted": 1,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "shopping-nuevocentro",
@@ -3865,11 +3881,11 @@
     "longitude": -56.169246,
     "presence": "listed",
     "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "shopping-sineriz",
@@ -3898,6 +3914,22 @@
     "presence": "listed",
     "connectors": 12,
     "operational": 12,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
+    "slug": "surfside-punta-del-este",
+    "name": "Surfside Punta del Este",
+    "address": "Avenida Francisca Fajardo & Rafael Barrada...",
+    "city": "Punta del Este",
+    "department": "Desconocido",
+    "latitude": -34.919354,
+    "longitude": -54.8738141,
+    "presence": "listed",
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -4087,13 +4119,13 @@
     "department": "Montevideo",
     "latitude": -34.861207,
     "longitude": -56.0733388,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "termas-de-dayman",
@@ -4153,11 +4185,11 @@
     "longitude": -57.0558791,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "terminal-del-cerro",
@@ -4169,11 +4201,11 @@
     "longitude": -56.248884,
     "presence": "listed",
     "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "terminal-del-cerro-2",
@@ -4311,13 +4343,13 @@
     "department": "Desconocido",
     "latitude": -34.723929,
     "longitude": -56.2206545,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "tienda-inglesa-central",
@@ -4328,8 +4360,8 @@
     "latitude": -34.883584,
     "longitude": -56.0816265,
     "presence": "listed",
-    "connectors": 3,
-    "operational": 3,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -4393,11 +4425,11 @@
     "longitude": -56.615782,
     "presence": "listed",
     "connectors": 3,
-    "operational": 2,
-    "faulted": 1,
+    "operational": 3,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "utec-durazno",
