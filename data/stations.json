@@ -428,8 +428,8 @@
     "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "ancap-guichon",
@@ -599,13 +599,13 @@
     "department": "Soriano",
     "latitude": -33.26307,
     "longitude": -58.017944,
-    "presence": "delisted",
-    "connectors": 0,
+    "presence": "listed",
+    "connectors": 1,
     "operational": 0,
-    "faulted": 0,
+    "faulted": 1,
     "unknown": 0,
     "absent": 1,
-    "outOfService": 1
+    "outOfService": 2
   },
   {
     "slug": "ancap-minas",
@@ -681,11 +681,11 @@
     "longitude": -55.856194,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "ancap-rio-branco",
@@ -729,11 +729,11 @@
     "longitude": -54.327217,
     "presence": "listed",
     "connectors": 4,
-    "operational": 0,
-    "faulted": 4,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 2,
-    "outOfService": 6
+    "outOfService": 2
   },
   {
     "slug": "ancap-roosevelt-punta-del-este",
@@ -1511,13 +1511,13 @@
     "department": "Tacuarembó",
     "latitude": -32.813112,
     "longitude": -56.503748,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
-    "absent": 2,
-    "outOfService": 2
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "chuy-dfa",
@@ -1704,8 +1704,8 @@
     "latitude": -34.942857,
     "longitude": -54.933465,
     "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1720,8 +1720,8 @@
     "latitude": -34.91543,
     "longitude": -56.156037,
     "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1833,11 +1833,11 @@
     "longitude": -56.140618,
     "presence": "listed",
     "connectors": 22,
-    "operational": 21,
-    "faulted": 1,
+    "operational": 20,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 2
   },
   {
     "slug": "electrolinera-malvin",
@@ -1849,11 +1849,11 @@
     "longitude": -56.104194,
     "presence": "listed",
     "connectors": 8,
-    "operational": 8,
-    "faulted": 0,
+    "operational": 6,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "electrolinera-rocha",
@@ -2296,8 +2296,8 @@
     "latitude": -34.868071,
     "longitude": -56.186521,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 6,
+    "operational": 6,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -2569,11 +2569,11 @@
     "longitude": -54.210895,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "latu",
@@ -2599,13 +2599,13 @@
     "department": "San José",
     "latitude": -34.6361232,
     "longitude": -56.6227858,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "liga-de-fomento-punta-del-este",
@@ -2617,11 +2617,11 @@
     "longitude": -54.940704,
     "presence": "listed",
     "connectors": 8,
-    "operational": 6,
-    "faulted": 2,
+    "operational": 7,
+    "faulted": 1,
     "unknown": 0,
     "absent": 2,
-    "outOfService": 4
+    "outOfService": 3
   },
   {
     "slug": "liv-district-carrasco-1",
@@ -2679,13 +2679,13 @@
     "department": "Canelones",
     "latitude": -34.7319728,
     "longitude": -56.248159,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "macromercado-maldonado",
@@ -2791,13 +2791,13 @@
     "department": "Desconocido",
     "latitude": -34.766436,
     "longitude": -55.7608969,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "municipio-de-young",
@@ -2920,12 +2920,12 @@
     "latitude": -34.8853358,
     "longitude": -56.1955046,
     "presence": "listed",
-    "connectors": 2,
+    "connectors": 4,
     "operational": 2,
-    "faulted": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "palacio-de-la-luz-paraguay",
@@ -3017,11 +3017,11 @@
     "longitude": -56.146114,
     "presence": "listed",
     "connectors": 4,
-    "operational": 2,
-    "faulted": 2,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "parque-de-minas",
@@ -3815,13 +3815,13 @@
     "department": "San José",
     "latitude": -34.342544,
     "longitude": -56.70298,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "san-rafael",
@@ -3864,8 +3864,8 @@
     "latitude": -34.794604,
     "longitude": -55.9982013,
     "presence": "listed",
-    "connectors": 3,
-    "operational": 3,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -3895,13 +3895,13 @@
     "department": "Montevideo",
     "latitude": -34.869657,
     "longitude": -56.169246,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
+    "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 1
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "shopping-sineriz",
@@ -4231,13 +4231,13 @@
     "department": "Montevideo",
     "latitude": -34.873204,
     "longitude": -56.249964,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
-    "absent": 2,
-    "outOfService": 2
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "terminal-fray-bentos",
@@ -4312,12 +4312,12 @@
     "latitude": -34.036811,
     "longitude": -53.562956,
     "presence": "listed",
-    "connectors": 2,
+    "connectors": 4,
     "operational": 2,
-    "faulted": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 1,
-    "outOfService": 1
+    "outOfService": 3
   },
   {
     "slug": "terminal-san-carlos",
