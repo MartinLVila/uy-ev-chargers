@@ -135,13 +135,13 @@
     "department": "Río Negro",
     "latitude": -32.913389,
     "longitude": -57.406569,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "ancap-bella-union",
@@ -649,11 +649,11 @@
     "longitude": -56.520291,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "ancap-paysandu",
@@ -935,13 +935,13 @@
     "department": "Canelones",
     "latitude": -34.646658,
     "longitude": -56.058881,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "ancap-solanas",
@@ -952,8 +952,8 @@
     "latitude": -34.8779691,
     "longitude": -55.0527856,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1033,11 +1033,11 @@
     "longitude": -54.7620305,
     "presence": "listed",
     "connectors": 1,
-    "operational": 1,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "ancap-velazquez",
@@ -1082,6 +1082,22 @@
     "presence": "listed",
     "connectors": 2,
     "operational": 2,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
+    "slug": "argentino-hotel",
+    "name": "Argentino Hotel",
+    "address": "Zabala esq. Rbla. De Los Argentinos",
+    "city": "Piriápolis",
+    "department": "Maldonado",
+    "latitude": -34.8628138,
+    "longitude": -55.2792925,
+    "presence": "listed",
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1433,11 +1449,11 @@
     "longitude": -56.47604,
     "presence": "listed",
     "connectors": 1,
-    "operational": 1,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "casino-parque-hotel",
@@ -1481,11 +1497,11 @@
     "longitude": -55.7644038,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 1,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "centro-de-eventos-latu",
@@ -1513,11 +1529,11 @@
     "longitude": -56.503748,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "chuy-dfa",
@@ -1577,11 +1593,11 @@
     "longitude": -57.835495,
     "presence": "listed",
     "connectors": 7,
-    "operational": 7,
-    "faulted": 0,
+    "operational": 6,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "colonia-valdense",
@@ -1792,6 +1808,22 @@
     "outOfService": 0
   },
   {
+    "slug": "el-correo-pan-de-azucar",
+    "name": "El Correo Pan de Azucar",
+    "address": "Fransisco Bonilla Esq. Gral Artigas",
+    "city": "Pan de Azucar",
+    "department": "Maldonado",
+    "latitude": -34.7768012,
+    "longitude": -55.2227797,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
     "slug": "el-eucalipto",
     "name": "El Eucalipto",
     "address": "Ruta 26 km 99",
@@ -1801,11 +1833,11 @@
     "longitude": -57.2672754,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "el-pinar",
@@ -1849,11 +1881,11 @@
     "longitude": -56.140618,
     "presence": "listed",
     "connectors": 22,
-    "operational": 19,
-    "faulted": 3,
+    "operational": 21,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 3
+    "outOfService": 1
   },
   {
     "slug": "electrolinera-malvin",
@@ -1865,11 +1897,11 @@
     "longitude": -56.104194,
     "presence": "listed",
     "connectors": 8,
-    "operational": 6,
-    "faulted": 2,
+    "operational": 8,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "electrolinera-rocha",
@@ -2162,6 +2194,22 @@
   {
     "slug": "estacionamiento-municipal-1",
     "name": "Estacionamiento Municipal 1",
+    "address": "Roman Guerra y Arturo Santana",
+    "city": "Maldonado",
+    "department": "Maldonado",
+    "latitude": -34.9110371,
+    "longitude": -54.9564014,
+    "presence": "listed",
+    "connectors": 4,
+    "operational": 4,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
+    "slug": "estacionamiento-municipal-2",
+    "name": "Estacionamiento Municipal 2",
     "address": "Roman Guerra y 25 de Mayo",
     "city": "Maldonado",
     "department": "Maldonado",
@@ -2279,13 +2327,13 @@
     "department": "Cerro Largo",
     "latitude": -32.513016,
     "longitude": -54.523987,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "geant-1",
@@ -2521,11 +2569,11 @@
     "longitude": -56.496295,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "la-barra",
@@ -2985,11 +3033,11 @@
     "longitude": -56.1955046,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "palacio-de-la-luz-paraguay",
@@ -3081,11 +3129,11 @@
     "longitude": -56.146114,
     "presence": "listed",
     "connectors": 4,
-    "operational": 3,
-    "faulted": 1,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "parque-de-minas",
@@ -3239,13 +3287,13 @@
     "department": "Colonia",
     "latitude": -33.8758797,
     "longitude": -57.3708861,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "plaza-artigas-la-floresta",
@@ -3801,11 +3849,11 @@
     "longitude": -54.385449,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "punta-del-este-parada-3",
@@ -4009,11 +4057,11 @@
     "longitude": -56.0580876,
     "presence": "listed",
     "connectors": 12,
-    "operational": 12,
-    "faulted": 0,
+    "operational": 10,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "surfside-punta-del-este",
@@ -4199,13 +4247,13 @@
     "department": "Tacuarembó",
     "latitude": -31.712854,
     "longitude": -55.977657,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "tenis-san-nicolas",
@@ -4377,11 +4425,11 @@
     "longitude": -55.274783,
     "presence": "listed",
     "connectors": 8,
-    "operational": 6,
-    "faulted": 2,
+    "operational": 8,
+    "faulted": 0,
     "unknown": 0,
     "absent": 3,
-    "outOfService": 5
+    "outOfService": 3
   },
   {
     "slug": "terminal-punta-del-diablo",
