@@ -135,12 +135,12 @@
     "department": "Río Negro",
     "latitude": -32.913389,
     "longitude": -57.406569,
-    "presence": "delisted",
-    "connectors": 0,
+    "presence": "listed",
+    "connectors": 1,
     "operational": 0,
-    "faulted": 0,
+    "faulted": 1,
     "unknown": 0,
-    "absent": 1,
+    "absent": 0,
     "outOfService": 1
   },
   {
@@ -215,13 +215,13 @@
     "department": "Tacuarembó",
     "latitude": -32.232676,
     "longitude": -54.966438,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "ancap-cardona",
@@ -649,11 +649,11 @@
     "longitude": -56.520291,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "ancap-paysandu",
@@ -1449,11 +1449,11 @@
     "longitude": -56.47604,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "casino-parque-hotel",
@@ -1529,11 +1529,11 @@
     "longitude": -56.503748,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "chuy-dfa",
@@ -2569,11 +2569,11 @@
     "longitude": -56.496295,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "la-barra",
@@ -2679,12 +2679,12 @@
     "department": "Rocha",
     "latitude": -33.679473,
     "longitude": -54.210895,
-    "presence": "listed",
-    "connectors": 1,
+    "presence": "delisted",
+    "connectors": 0,
     "operational": 0,
-    "faulted": 1,
+    "faulted": 0,
     "unknown": 0,
-    "absent": 0,
+    "absent": 1,
     "outOfService": 1
   },
   {
@@ -3287,13 +3287,13 @@
     "department": "Colonia",
     "latitude": -33.8758797,
     "longitude": -57.3708861,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
-    "absent": 1,
-    "outOfService": 1
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "plaza-artigas-la-floresta",
@@ -3577,11 +3577,11 @@
     "longitude": -57.8650452,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "plaza-independencia-durazno",
@@ -3896,8 +3896,8 @@
     "latitude": -34.939691,
     "longitude": -54.934102,
     "presence": "listed",
-    "connectors": 4,
-    "operational": 4,
+    "connectors": 3,
+    "operational": 3,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -3913,11 +3913,11 @@
     "longitude": -57.1992881,
     "presence": "listed",
     "connectors": 1,
-    "operational": 1,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "rocha-oficina-de-turismo",
@@ -4041,11 +4041,11 @@
     "longitude": -55.523848,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 3,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "skatepark-carrasco",
@@ -4057,11 +4057,11 @@
     "longitude": -56.0580876,
     "presence": "listed",
     "connectors": 12,
-    "operational": 10,
-    "faulted": 2,
+    "operational": 12,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "surfside-punta-del-este",
@@ -4151,13 +4151,13 @@
     "department": "Maldonado",
     "latitude": -34.909077,
     "longitude": -54.955319,
-    "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 2,
+    "outOfService": 2
   },
   {
     "slug": "tata-melo",
