@@ -25,11 +25,11 @@
     "longitude": -56.15184,
     "presence": "listed",
     "connectors": 8,
-    "operational": 6,
-    "faulted": 2,
+    "operational": 8,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "aeropuerto-de-carrasco",
@@ -1000,11 +1000,11 @@
     "latitude": -33.513166,
     "longitude": -56.907767,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "connectors": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
-    "absent": 0,
+    "absent": 2,
     "outOfService": 2
   },
   {
@@ -1063,9 +1063,9 @@
     "department": "Rivera",
     "latitude": -31.775192,
     "longitude": -54.687176,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
     "absent": 1,
@@ -1129,11 +1129,11 @@
     "longitude": -54.960424,
     "presence": "listed",
     "connectors": 4,
-    "operational": 3,
-    "faulted": 1,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "av-fco-soca-y-libertad",
@@ -1305,11 +1305,11 @@
     "longitude": -56.185279,
     "presence": "listed",
     "connectors": 14,
-    "operational": 12,
-    "faulted": 2,
+    "operational": 14,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "belloni",
@@ -1433,11 +1433,11 @@
     "longitude": -56.391217,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "carlos-reyles",
@@ -1497,11 +1497,11 @@
     "longitude": -55.7644038,
     "presence": "listed",
     "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "centro-de-eventos-latu",
@@ -1609,11 +1609,11 @@
     "longitude": -57.2530074,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "disa-san-ramon",
@@ -1865,11 +1865,11 @@
     "longitude": -53.453456,
     "presence": "listed",
     "connectors": 10,
-    "operational": 8,
-    "faulted": 2,
+    "operational": 10,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "electrolinera-leguizamon",
@@ -1897,11 +1897,11 @@
     "longitude": -56.104194,
     "presence": "listed",
     "connectors": 8,
-    "operational": 6,
-    "faulted": 2,
+    "operational": 8,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "electrolinera-rocha",
@@ -1913,11 +1913,11 @@
     "longitude": -54.3207434,
     "presence": "listed",
     "connectors": 10,
-    "operational": 8,
-    "faulted": 2,
+    "operational": 10,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "estacion-atlantida",
@@ -2056,8 +2056,8 @@
     "latitude": -33.249869,
     "longitude": -58.027995,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 1,
+    "operational": 1,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -2729,11 +2729,11 @@
     "longitude": -54.940704,
     "presence": "listed",
     "connectors": 8,
-    "operational": 7,
-    "faulted": 1,
+    "operational": 8,
+    "faulted": 0,
     "unknown": 0,
     "absent": 2,
-    "outOfService": 3
+    "outOfService": 2
   },
   {
     "slug": "liv-district-carrasco-1",
@@ -2744,12 +2744,12 @@
     "latitude": -34.873683,
     "longitude": -56.0383872,
     "presence": "listed",
-    "connectors": 2,
-    "operational": 2,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
-    "absent": 2,
-    "outOfService": 2
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "liv-district-carrasco-2",
@@ -2759,13 +2759,13 @@
     "department": "Montevideo",
     "latitude": -34.873759,
     "longitude": -56.0383241,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
-    "absent": 2,
-    "outOfService": 2
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "macromercado-carrasco",
@@ -2842,6 +2842,22 @@
     "presence": "listed",
     "connectors": 2,
     "operational": 2,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
+    "slug": "marioni-agrorepuestos-ruta-5",
+    "name": "Marioni Agrorepuestos - Ruta 5",
+    "address": "Ruta 5 km 46,600",
+    "city": "Canelones",
+    "department": "Canelones",
+    "latitude": -34.510859,
+    "longitude": -56.277031,
+    "presence": "listed",
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -3319,13 +3335,13 @@
     "department": "Colonia",
     "latitude": -33.8758797,
     "longitude": -57.3708861,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "plaza-artigas-la-floresta",
@@ -3401,11 +3417,11 @@
     "longitude": -56.2143769,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "plaza-atlantida",
@@ -3577,11 +3593,11 @@
     "longitude": -54.9431513,
     "presence": "listed",
     "connectors": 4,
-    "operational": 3,
-    "faulted": 1,
+    "operational": 4,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "plaza-de-los-ninos",
@@ -3736,12 +3752,12 @@
     "latitude": -34.8763551,
     "longitude": -56.0377477,
     "presence": "listed",
-    "connectors": 18,
-    "operational": 18,
-    "faulted": 0,
+    "connectors": 20,
+    "operational": 17,
+    "faulted": 3,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 3
   },
   {
     "slug": "plaza-rivera-fray-bentos",
@@ -3928,8 +3944,8 @@
     "latitude": -34.939691,
     "longitude": -54.934102,
     "presence": "listed",
-    "connectors": 3,
-    "operational": 3,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -4007,6 +4023,22 @@
     "department": "Canelones",
     "latitude": -34.288229,
     "longitude": -55.958338,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 0,
+    "outOfService": 0
+  },
+  {
+    "slug": "santa-lucia-hospital",
+    "name": "Santa Lucía Hospital",
+    "address": "Ruta 11 esquina Luis Alberto de Herrera",
+    "city": "Santa Lucía",
+    "department": "Canelones",
+    "latitude": -34.459216,
+    "longitude": -56.385055,
     "presence": "listed",
     "connectors": 2,
     "operational": 2,
@@ -4104,8 +4136,8 @@
     "latitude": -34.919354,
     "longitude": -54.8738141,
     "presence": "listed",
-    "connectors": 4,
-    "operational": 4,
+    "connectors": 3,
+    "operational": 3,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -4183,13 +4215,13 @@
     "department": "Maldonado",
     "latitude": -34.909077,
     "longitude": -54.955319,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
-    "absent": 2,
-    "outOfService": 2
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "tata-melo",
@@ -4279,13 +4311,13 @@
     "department": "Tacuarembó",
     "latitude": -31.712854,
     "longitude": -55.977657,
-    "presence": "delisted",
-    "connectors": 0,
-    "operational": 0,
+    "presence": "listed",
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
-    "absent": 2,
-    "outOfService": 2
+    "absent": 0,
+    "outOfService": 0
   },
   {
     "slug": "tenis-san-nicolas",
@@ -4553,11 +4585,11 @@
     "longitude": -55.7671658,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "uam",
@@ -4665,11 +4697,11 @@
     "longitude": -54.3985881,
     "presence": "listed",
     "connectors": 8,
-    "operational": 5,
-    "faulted": 3,
+    "operational": 7,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 3
+    "outOfService": 1
   },
   {
     "slug": "voltt-test",
