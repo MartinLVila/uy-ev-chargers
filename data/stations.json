@@ -537,11 +537,11 @@
     "longitude": -56.744655,
     "presence": "listed",
     "connectors": 3,
-    "operational": 3,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "ancap-los-cerrillos",
@@ -681,11 +681,11 @@
     "longitude": -55.856194,
     "presence": "listed",
     "connectors": 1,
-    "operational": 0,
-    "faulted": 1,
+    "operational": 1,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "ancap-rio-branco",
@@ -729,11 +729,11 @@
     "longitude": -54.327217,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 2,
-    "outOfService": 2
+    "outOfService": 4
   },
   {
     "slug": "ancap-roosevelt-punta-del-este",
@@ -857,11 +857,11 @@
     "longitude": -55.576509,
     "presence": "listed",
     "connectors": 2,
-    "operational": 1,
-    "faulted": 1,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 0
   },
   {
     "slug": "ancap-santa-lucia",
@@ -1097,11 +1097,11 @@
     "longitude": -55.2792925,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 3,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "atlantida-dc2",
@@ -1497,11 +1497,11 @@
     "longitude": -55.7644038,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 1,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "centro-de-eventos-latu",
@@ -1607,9 +1607,25 @@
     "department": "Colonia",
     "latitude": -34.3371311,
     "longitude": -57.2530074,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
+    "faulted": 0,
+    "unknown": 0,
+    "absent": 1,
+    "outOfService": 1
+  },
+  {
+    "slug": "diagonal-n-3-parque-del-plata",
+    "name": "Diagonal N°3 Parque del Plata",
+    "address": "Diagonal N°3 casi Av. Argentina",
+    "city": "Parque del Plata",
+    "department": "Canelones",
+    "latitude": -34.751444,
+    "longitude": -55.710111,
     "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -1881,11 +1897,11 @@
     "longitude": -56.140618,
     "presence": "listed",
     "connectors": 22,
-    "operational": 21,
-    "faulted": 1,
+    "operational": 20,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 1
+    "outOfService": 2
   },
   {
     "slug": "electrolinera-malvin",
@@ -2056,8 +2072,8 @@
     "latitude": -33.249869,
     "longitude": -58.027995,
     "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "connectors": 2,
+    "operational": 2,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -2409,11 +2425,11 @@
     "longitude": -56.186521,
     "presence": "listed",
     "connectors": 6,
-    "operational": 6,
-    "faulted": 0,
+    "operational": 4,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "hospital-bse",
@@ -3705,11 +3721,11 @@
     "longitude": -58.134127,
     "presence": "listed",
     "connectors": 2,
-    "operational": 2,
-    "faulted": 0,
+    "operational": 0,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "plaza-los-fundadores",
@@ -3753,11 +3769,11 @@
     "longitude": -56.0377477,
     "presence": "listed",
     "connectors": 20,
-    "operational": 17,
-    "faulted": 3,
+    "operational": 18,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 3
+    "outOfService": 2
   },
   {
     "slug": "plaza-rivera-fray-bentos",
@@ -3944,8 +3960,8 @@
     "latitude": -34.939691,
     "longitude": -54.934102,
     "presence": "listed",
-    "connectors": 4,
-    "operational": 4,
+    "connectors": 3,
+    "operational": 3,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -3959,13 +3975,13 @@
     "department": "Salto",
     "latitude": -31.2809458,
     "longitude": -57.1992881,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "rocha-oficina-de-turismo",
@@ -4073,11 +4089,11 @@
     "longitude": -56.2027049,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 3,
+    "faulted": 1,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 1
   },
   {
     "slug": "shopping-nuevocentro",
@@ -4136,8 +4152,8 @@
     "latitude": -34.919354,
     "longitude": -54.8738141,
     "presence": "listed",
-    "connectors": 3,
-    "operational": 3,
+    "connectors": 4,
+    "operational": 4,
     "faulted": 0,
     "unknown": 0,
     "absent": 0,
@@ -4457,11 +4473,11 @@
     "longitude": -54.158635,
     "presence": "listed",
     "connectors": 4,
-    "operational": 4,
-    "faulted": 0,
+    "operational": 2,
+    "faulted": 2,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 0
+    "outOfService": 2
   },
   {
     "slug": "terminal-omnibus-jose-battle-y-ordonez",
@@ -4535,13 +4551,13 @@
     "department": "Colonia",
     "latitude": -34.264543,
     "longitude": -57.610165,
-    "presence": "listed",
-    "connectors": 1,
-    "operational": 1,
+    "presence": "delisted",
+    "connectors": 0,
+    "operational": 0,
     "faulted": 0,
     "unknown": 0,
-    "absent": 0,
-    "outOfService": 0
+    "absent": 1,
+    "outOfService": 1
   },
   {
     "slug": "test-location",
@@ -4585,11 +4601,11 @@
     "longitude": -55.7671658,
     "presence": "listed",
     "connectors": 2,
-    "operational": 0,
-    "faulted": 2,
+    "operational": 2,
+    "faulted": 0,
     "unknown": 0,
     "absent": 0,
-    "outOfService": 2
+    "outOfService": 0
   },
   {
     "slug": "uam",
